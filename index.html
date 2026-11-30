@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kisan Awaaz</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><b>🌱 Kisan Awaaz</b><select id="language" aria-label="Language"><option value="en-IN">English</option><option value="ta-IN">தமிழ்</option></select></header>
+<main>
+<section class="hero"><small>VOICE-FIRST FARMING COMPANION</small><h1 data-en="Your farm. Your language. Clear guidance." data-ta="உங்கள் விவசாயம். உங்கள் மொழி. தெளிவான வழிகாட்டுதல்.">Your farm. Your language. Clear guidance.</h1><p>Ask about crops, soil and farm weather. Speak or type to explore this prototype.</p></section>
+<div class="grid">
+<section class="card"><small>01 / ASK</small><h2>Talk to Kisan Awaaz</h2><p class="muted">Try: “How often should I water my tomato plants?”</p><div class="row"><input id="question" placeholder="Type your farming question" aria-label="Your farming question"><button id="askBtn">Ask ↗</button></div><button class="secondary" id="micBtn">🎤 Speak your question</button><p id="voiceStatus" class="muted">Voice input works in supported browsers.</p><div id="answer" class="result" aria-live="polite">Welcome! Ask a question to see a sample response.</div></section>
+<section class="card"><small>02 / WEATHER</small><h2>Farm weather brief</h2><div class="weather"><b>29°</b><span>🌤️ Partly cloudy</span></div><div class="stats"><span>Rain chance <b>30%</b></span><span>Humidity <b>68%</b></span><span>Wind <b>12 km/h</b></span></div><p class="note">Illustrative demo values only. Connect a weather API for live forecasts.</p></section>
+<section class="card"><small>03 / SOIL & CROP</small><h2>Build a crop snapshot</h2><label>Crop<select id="crop"><option>Tomato</option><option>Rice</option><option>Groundnut</option><option>Banana</option></select></label><label>Soil type<select id="soil"><option>Red soil</option><option>Black soil</option><option>Alluvial soil</option><option>Sandy soil</option><option>Not sure</option></select></label><label>Village / district<input id="place" placeholder="e.g. Coimbatore"></label><button id="planBtn">Create sample crop plan</button><div id="plan" class="result">Your crop snapshot will appear here.</div></section>
+<section class="card"><small>04 / CROP HEALTH</small><h2>Add a crop photo</h2><label class="upload">📷 Choose a leaf or crop photo<input id="photo" type="file" accept="image/*"></label><img id="preview" alt="Selected crop preview" hidden><p class="note">Photo preview only; no automated diagnosis. For serious symptoms, contact your local KVK/agriculture officer.</p></section>
+</div>
+<section class="safety"><b>🛡️ Safer recommendations</b><p>Confirm fertilizer and pesticide decisions with a qualified local agricultural officer and official soil-test guidance.</p></section>
+</main><footer>Student prototype • Sample data only</footer><script src="app.js"></script></body></html>
